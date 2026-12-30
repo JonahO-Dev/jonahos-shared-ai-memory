@@ -1,0 +1,13 @@
+{
+  "project": "demo",
+  "key": "tidepool",
+  "title": "Tidepool field guide",
+  "objective": "Let visitors identify coastal species without a mobile signal.",
+  "current_state": "The field guide loads 24 illustrated species cards offline.",
+  "add_decisions": [
+    "Keep observations on the device until the visitor chooses to export."
+  ],
+  "next_action": "Test offline search on the ferry.",
+  "expected_version": 0,
+  "source": "Fictional field study"
+}

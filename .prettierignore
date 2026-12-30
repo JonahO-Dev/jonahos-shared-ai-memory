@@ -1,0 +1,7 @@
+dist/
+.wrangler/
+backups/
+package-lock.json
+*.md
+# Kept as strict JSON so the setup helper can read it.
+*.jsonc

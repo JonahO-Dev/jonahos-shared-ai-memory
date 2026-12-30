@@ -1,0 +1,9 @@
+{
+  "services": [
+    {
+      "binding": "CRM",
+      "service": "replace-with-your-own-service",
+      "entrypoint": "CrmService"
+    }
+  ]
+}

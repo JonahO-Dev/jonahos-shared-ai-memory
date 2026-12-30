@@ -1,0 +1,3 @@
+# Example format only. The local demo generates an ephemeral key.
+# Use Wrangler's interactive secret prompt on a hosted installation.
+OWNER_KEY=

@@ -1,0 +1,63 @@
+{
+  "name": "jonahos-shared-ai-memory",
+  "version": "0.6.0-rc.1",
+  "description": "Self-hosted, versioned project memory that ChatGPT, Claude and Gemini can share over the Model Context Protocol.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-memory",
+    "shared-memory",
+    "cloudflare-workers",
+    "cloudflare-d1",
+    "oauth",
+    "self-hosted"
+  ],
+  "homepage": "https://github.com/JonahO-Dev/jonahos-shared-ai-memory#readme",
+  "bugs": {
+    "url": "https://github.com/JonahO-Dev/jonahos-shared-ai-memory/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonahO-Dev/jonahos-shared-ai-memory.git"
+  },
+  "author": "Jonah (https://github.com/JonahO-Dev)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "handoff": "node tests/handoff.mjs",
+    "test": "node tests/verify.mjs && node tests/handoff.mjs && node tests/workflows.mjs && node tests/security.mjs && node tests/optional.mjs && node tests/configure.mjs && node tests/boundaries.mjs && node tests/recovery.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "bench": "node tests/benchmark.mjs",
+    "screenshots": "node tests/browser.mjs --capture",
+    "check": "node scripts/check.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build": "wrangler deploy --dry-run --config wrangler.example.jsonc --outdir dist",
+    "verify": "npm run check && npm run format:check && npm test && npm run build",
+    "configure": "node scripts/configure.mjs",
+    "login": "wrangler login",
+    "migrate": "wrangler d1 migrations apply DB --remote --config wrangler.local.jsonc",
+    "deploy": "wrangler deploy --config wrangler.local.jsonc",
+    "key": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('hex'))\"",
+    "secret": "wrangler secret put OWNER_KEY --config wrangler.local.jsonc",
+    "backup": "node backup.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.5.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261217.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "wrangler": "4.177.0"
+  }
+}
