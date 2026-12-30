@@ -59,5 +59,10 @@
     "playwright-core": "1.66.1",
     "prettier": "3.10.3",
     "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws@8.23.1": "8.23.2"
+    }
   }
 }
