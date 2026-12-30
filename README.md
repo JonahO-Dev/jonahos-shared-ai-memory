@@ -23,9 +23,18 @@
 
 JonahOS Memory is a small self-hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. It keeps the goal, decisions, open problems and next action of each project, so you can stop in one assistant and continue in another without explaining everything again.
 
+![Simulated handoff showing ChatGPT creating a hackathon budget, Claude adding a 10% buffer and Gemini calculating the number of sponsors needed](docs/images/file-handoff.gif)
+
+<p align="center"><em>Simulated chats with shared storage. JonahOS tracks the file link and version. Each assistant needs its own access to the file.</em></p>
+
+<details>
+<summary>View the local owner console</summary>
+
 ![A saved checkpoint for the fictional Tidepool field guide in the owner console](docs/images/04-saved.png)
 
 <p align="center"><em>The owner console, running locally with fictional data. <a href="docs/gallery.md">See the full gallery.</a></em></p>
+
+</details>
 
 ## Why it exists
 
