@@ -4,7 +4,7 @@
 
 <h1 align="center">JonahOS Memory</h1>
 
-<p align="center"><strong>One memory. Every AI.</strong><br>A persistent memory layer that lets ChatGPT, Claude and Gemini share context, decisions and file links, on a server you own.</p>
+<p align="center"><strong>One memory. Every AI.</strong><br>A self-hosted AI memory layer that lets ChatGPT, Claude and Gemini share context, decisions and file references across conversations. One memory. Every AI.</p>
 <p align="center">
   <a href="https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/workflows/verify.yml"><img alt="Verify workflow status" src="https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/workflows/verify.yml/badge.svg?branch=main"></a>
   <img alt="Release candidate 0.6.0-rc.1" src="https://img.shields.io/badge/release-0.6.0--rc.1-422048?style=flat-square">
