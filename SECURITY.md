@@ -4,7 +4,7 @@ JonahOS Memory is a self-hosted service for one owner. This page explains what i
 
 ## Report a vulnerability
 
-Use **Security → Report a vulnerability** on the [repository page](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/security). That opens a private report. If the button is missing, open an issue that asks for a private contact and says nothing about the problem itself.
+Use **Security and quality → Report a vulnerability** on the [repository page](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/security). That opens a private report. If the button is missing, open an issue that asks for a private contact and says nothing about the problem itself.
 
 Include the version, the affected route or tool, steps that use fictional data and the impact you expect. Leave out keys, tokens, database exports, consent page addresses and network traces. This is a personal project without a guaranteed response time. Fixes go to the latest release only.
 
