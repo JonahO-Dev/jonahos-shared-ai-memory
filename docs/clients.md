@@ -6,6 +6,8 @@ Start with the HTTPS origin of **your** deployed Worker plus `/mcp`. For example
 
 The same endpoint supports all three callback profiles. Provider menus, eligibility and confirmation rules change often. These steps were compared with the linked provider documentation in December 2026. The automated tests use each provider's callback format locally. They do not sign in to provider accounts.
 
+**Want to skip the @ mention?** After connecting, use [step 8](install.md#8-save-and-resume-automatically) to add the same opt-in instructions to ChatGPT and Claude. It includes a test for saved decisions and a separate test for editing one shared file. Use Gemini manually in this workflow.
+
 ## Shared consent steps
 
 1. Start the connection inside the client. Choose **OAuth** and **dynamic client registration (DCR)** where offered. Do not paste an owner key into provider settings. This Worker disables client ID metadata document registration (CIMD).
@@ -58,7 +60,7 @@ Use separate new conversations on a staging instance. Authorize ChatGPT and Clau
 
 > Retrieve demo/reef-test from the connected app and inspect both revisions. Report the objective, decision, completed test, next action and author of each revision. Make no changes.
 
-Expect v2 with both the on-device decision and keyboard task. Confirm the same result in the browser. If one client lacks native support, record that gap. A pasted summary cannot independently verify connector access. To check hands-off use separately, install the optional [instruction block](../examples/assistant-instructions.txt) and repeat with a fresh key in ordinary language. Record whether selection and confirmation were needed.
+Expect v2 with both the on-device decision and keyboard task. Confirm the same result in the browser. If one client lacks native support, record that gap. A pasted summary cannot independently verify connector access. To check automatic use separately in ChatGPT and Claude, follow the [fresh-chat test](install.md#8-save-and-resume-automatically). Record whether selection and confirmation were needed.
 
 ## Capturing vendor evidence
 

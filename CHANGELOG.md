@@ -2,6 +2,12 @@
 
 Notable changes to JonahOS Memory. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## Setup and file handoffs
+
+- Added a [step-by-step installation](docs/install.md) from the first local project through Cloudflare storage, the MCP endpoint and consent in each assistant.
+- Added [automatic save and resume](docs/install.md#8-save-and-resume-automatically) for ChatGPT and Claude with opt-in instructions and a test for resuming in a second app. Gemini uses manual selection and write approval.
+- Included a [shared-file walkthrough](README.md) and updated the development dependency lock for [Miniflare’s WebSocket library](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/commit/ac769813290127ffa375f6912a07d05256ddbc73). The original release tag is unchanged.
+
 ## 0.6.0-rc.1
 
 First public release candidate. [Release notes](docs/releases/0.6.0-rc.1.md)
@@ -29,4 +35,16 @@ First public release candidate. [Release notes](docs/releases/0.6.0-rc.1.md)
 
 - The Zod update resolves [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5).
 
-Versions before 0.6.0 were private development builds and are not published here.
+## Earlier development milestones
+
+These versions describe the private prototypes that led to the public Worker. This repository contains the public edition.
+
+| Version | Change |
+| --- | --- |
+| 0.5.0 | Added optional CRM access with separate consent. |
+| 0.4.0 | Introduced structured checkpoints that preserve decisions across edits. |
+| 0.3.0 | Added project search and file references in a development build. |
+| 0.2.2 | Introduced opt-in automatic saving. |
+| 0.2.1 | Corrected consent for the Claude connection. |
+| 0.2 | Moved the service to a Cloudflare Worker. |
+| 0.1 | Prototyped local storage in Python. |

@@ -4,7 +4,7 @@
 
 <h1 align="center">JonahOS Memory</h1>
 
-<p align="center"><strong>One memory. Every AI.</strong><br>A self-hosted AI memory layer that lets ChatGPT, Claude and Gemini share context, decisions and file references across conversations. One memory. Every AI.</p>
+<p align="center"><strong>One memory. Every AI.</strong><br>A self-hosted AI memory layer that lets ChatGPT, Claude and Gemini share context, decisions and file references across conversations.</p>
 <p align="center">
   <a href="https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/workflows/verify.yml"><img alt="Verify workflow status" src="https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/workflows/verify.yml/badge.svg?branch=main"></a>
   <img alt="Release candidate 0.6.0-rc.1" src="https://img.shields.io/badge/release-0.6.0--rc.1-422048?style=flat-square">
@@ -15,8 +15,9 @@
 <p align="center">
   <a href="#try-it-locally">Quick start</a> ·
   <a href="docs/gallery.md">Screenshots</a> ·
-  <a href="docs/install.md">Install</a> ·
+  <a href="docs/install.md">Step-by-step setup</a> ·
   <a href="docs/clients.md">Connect assistants</a> ·
+  <a href="docs/install.md#8-save-and-resume-automatically">Automatic handoffs</a> ·
   <a href="docs/architecture.md">Architecture</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
@@ -26,6 +27,12 @@ JonahOS Memory is a small self-hosted [Model Context Protocol](https://modelcont
 ![Simulated handoff showing ChatGPT creating a hackathon budget, Claude adding a 10% buffer and Gemini calculating the number of sponsors needed](docs/images/file-handoff.gif)
 
 <p align="center"><em>Simulated chats with shared storage. JonahOS tracks the file link and version. Each assistant needs its own access to the file.</em></p>
+
+[Download ZIP](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/archive/refs/heads/main.zip) · [Version history](CHANGELOG.md)
+
+**[First installation →](docs/install.md)** Start with the local handoff. Then create your Cloudflare account, connect storage and add the MCP server to an assistant.
+
+**[Resume without mentioning JonahOS →](docs/install.md#8-save-and-resume-automatically)** Set up ChatGPT and Claude once. Ask “Pick up the hackathon budget” in a new chat. The assistant can recover your decisions and continue in the same shared file. Use Gemini manually for this workflow.
 
 <details>
 <summary>View the local owner console</summary>
@@ -128,7 +135,7 @@ One deployment serves one owner. The Worker checks the client's grant on every c
 
 [Setup steps and a real handoff test](docs/clients.md) are included for each one.
 
-**Automatic saving depends on the assistant.** The server cannot watch a conversation or recover work that was never saved. To opt in, add the [sample instructions](examples/assistant-instructions.txt) to your assistant.
+**[Automatic saving and retrieval](docs/install.md#8-save-and-resume-automatically)** · Add the [instructions](examples/assistant-instructions.txt) in ChatGPT and Claude. Test each direction without mentioning the connector. Approvals can still appear. Only successful saves carry over. The server cannot watch a chat or detect a usage limit. For Gemini, select the custom app manually and confirm writes.
 
 ## Documentation
 
