@@ -2,6 +2,11 @@
 
 Notable changes to JonahOS Memory. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## Local development update
+
+- Updated Miniflare’s development-only `ws` resolution from `8.23.2` to `8.23.4` for [GHSA-8862-65x6-997w](https://github.com/advisories/GHSA-8862-65x6-997w) and [GHSA-25qv-j4h4-x525](https://github.com/advisories/GHSA-25qv-j4h4-x525).
+- Run `npm ci` from the repository root, then `npm ls ws` and `npm audit`. Application code, storage and permission scopes are unchanged.
+
 ## Setup and file handoffs
 
 - Added a [step-by-step installation](docs/install.md) from the first local project through Cloudflare storage, the MCP endpoint and consent in each assistant.
